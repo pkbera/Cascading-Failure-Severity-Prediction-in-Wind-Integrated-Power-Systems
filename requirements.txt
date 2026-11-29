@@ -1,0 +1,13 @@
+# Python 3.10+
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+catboost
+shap
+matplotlib
+Pillow
+openpyxl
