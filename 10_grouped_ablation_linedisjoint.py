@@ -23,7 +23,7 @@ Round-2 additions for Reviewer 3.
       extra MATLAB export is needed.
 
 Uses this project's own config.py and data_utils.py: set ACTIVE_SCENARIO in
-config.py and run, as for the other scripts. Writes to OUTPUT_DIR.
+config.py and run, exactly as for scripts 01-08. Writes to OUTPUT_DIR.
 """
 import os
 import warnings

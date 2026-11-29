@@ -11,7 +11,7 @@ Compares, on IDENTICAL group-wise folds:
     (b) the two spectral metrics only             (2F)
     (c) both together                             (8F)
 
-Set ACTIVE_SCENARIO in config.py and run, as for the other scripts.
+Set ACTIVE_SCENARIO in config.py and run, exactly as for scripts 01-10.
 Writes loading_baseline_<scenario>.csv into OUTPUT_DIR.
 """
 import os
